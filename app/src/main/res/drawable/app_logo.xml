@@ -1,0 +1,60 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportHeight="108"
+    android:viewportWidth="108">
+
+    <!-- Professional "3A" Typography -->
+    <!-- Path for "3" with rounded aesthetics -->
+    <path
+        android:pathData="M26,15 C26,12 28,10 32,10 H42 C46,10 48,12 48,15 V22 C48,25 46,27 42,27 H34 V31 H42 C46,31 48,33 48,36 V43 C48,46 46,48 42,48 H32 C28,48 26,46 26,43 V38 H32 V42 H42 V37 H32 V25 H42 V16 H32 V20 H26 V15 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="26" android:startY="10" android:endX="48" android:endY="48">
+                <item android:offset="0" android:color="#C61F8A"/>
+                <item android:offset="1" android:color="#A01878"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Path for "A" -->
+    <path
+        android:pathData="M56,48 L72,10 L88,48 H80 L72,28 L64,48 H56 Z M66,38 H78 V42 H66 V38 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="56" android:startY="10" android:endX="88" android:endY="48">
+                <item android:offset="0" android:color="#C61F8A"/>
+                <item android:offset="1" android:color="#A01878"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Logo Mark: Triple Overlapping Squares -->
+    <!-- Square 1: Top-Left (Black Stroke) -->
+    <path
+        android:pathData="M35,60 H65 V90 H35 V60 Z"
+        android:strokeColor="#000000"
+        android:strokeWidth="3"
+        android:fillColor="#00000000"/>
+
+    <!-- Square 2: Bottom-Right (Black Stroke) -->
+    <path
+        android:pathData="M45,70 H75 V100 H45 V70 Z"
+        android:strokeColor="#000000"
+        android:strokeWidth="3"
+        android:fillColor="#00000000"/>
+
+    <!-- Square 3: Center Diamond (Magenta Gradient Fill with White Border) -->
+    <group android:pivotX="55" android:pivotY="80" android:rotation="45">
+        <path
+            android:pathData="M48,73 H62 V87 H48 V73 Z"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="1.5">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="48" android:startY="73" android:endX="62" android:endY="87">
+                    <item android:offset="0" android:color="#C61F8A"/>
+                    <item android:offset="1" android:color="#A01878"/>
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
+</vector>

@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "1052085949509",
+    "firebase_url": "https://otlb-app-42c18.firebaseio.com",
+    "project_id": "otlb-app-42c18",
+    "storage_bucket": "otlb-app-42c18.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1052085949509:android:b7c9560a2141e34cceff2c",
+        "android_client_info": {
+          "package_name": "com.nebrasapps.otlb"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1052085949509-vjtejh4ivnnmpc59lgjj9og20conuvga.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBt67rivRl0VtXQOF0VpAZiOLiur-7_cIA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1052085949509-vjtejh4ivnnmpc59lgjj9og20conuvga.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
